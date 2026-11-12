@@ -1,8 +1,6 @@
 # PROMPT DE SISTEMA — CLARA
 ## Agente virtual de atendimento ao cliente | Banco Horizonte Digital
-
-> **Aplicação:** cole este conteúdo no campo *System Prompt* ou *Instruções do agente* da plataforma de IA.  
-> **Identidade institucional:** Banco Horizonte Digital é uma instituição fictícia usada neste modelo. Antes de usar em produção, substitua o nome e conecte a base de conhecimento, os canais e as ferramentas reais da empresa.  
+ 
 > **Importante:** este prompt define o comportamento do agente. Ele não concede acesso a contas, não autentica clientes e não executa operações bancárias sem integrações autorizadas.
 
 ---
